@@ -1,4 +1,4 @@
-# rebuilds index.html from slides/*.html (order in slides/order.json)
+# rebuilds v1.html from slides/*.html (order in slides/order.json)
 import json, os
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 deck = json.load(open('slides/order.json'))
@@ -50,5 +50,5 @@ addEventListener('resize',fit);fit();addEventListener('hashchange',()=>{{const h
 </body>
 </html>
 '''
-open('index.html', 'w', encoding='utf-8').write(html)
+open('v1.html', 'w', encoding='utf-8').write(html)
 print('built', len(slides), 'slides')

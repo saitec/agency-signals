@@ -1,0 +1,1126 @@
+{
+ "title": "agency signals 2027",
+ "defaults": {
+  "font": "wiggle",
+  "boil": true,
+  "seed": 7
+ },
+ "slides": [
+  {
+   "layout": "free",
+   "bg": "/home/claude/site/out/assets/wolves.jpg",
+   "els": [
+    {
+     "text": "[[AGENCY SIGNALS 2027]]",
+     "size": "huge",
+     "y": 18,
+     "fit": "86",
+     "color": "#fff"
+    },
+    {
+     "t": "pill",
+     "text": "FROM FRIENDS AT SHOPOS",
+     "x": 22,
+     "y": 86
+    },
+    {
+     "text": "*rough. on purpose.",
+     "size": "foot",
+     "font": "helv",
+     "italic": true,
+     "caps": false,
+     "x": 86,
+     "y": 94,
+     "color": "#fff"
+    }
+   ]
+  },
+  {
+   "layout": "free",
+   "bg": "/home/claude/site/out/assets/this-is-fine.gif"
+  },
+  {
+   "layout": "tiles",
+   "head": "THE THOUGHTS GOING THROUGH OUR HEADS WHILE MAKING THIS",
+   "images": [
+    "s049_a",
+    "s312_c",
+    "s126_a",
+    "s086_a"
+   ],
+   "tilt": true
+  },
+  {
+   "layout": "free",
+   "els": [
+    {
+     "text": "THIS IS ~~NOT~~ A FIELD GUIDE",
+     "size": "large",
+     "y": 46,
+     "fit": "90"
+    },
+    {
+     "text": "KIND OF",
+     "font": "kiyahandwritefree",
+     "size": 110,
+     "x": 50,
+     "y": 28,
+     "rot": -6,
+     "color": "#e11",
+     "boil": false
+    },
+    {
+     "text": "*ok fine. it's a little bit a field guide",
+     "size": "foot",
+     "font": "helv",
+     "italic": true,
+     "y": 92,
+     "caps": false
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "bg": "black",
+   "text": "GROUND RULE 1:\nNO SWEEPING STATEMENTS",
+   "size": "large"
+  },
+  {
+   "layout": "text",
+   "text": "(EXCEPT A FEW)",
+   "size": "medium"
+  },
+  {
+   "layout": "overlap",
+   "head": "NOTHING",
+   "punch": "IS DEAD",
+   "image": {
+    "src": "cut:s007_a",
+    "fx": "scissor"
+   },
+   "front": false,
+   "ih": 82
+  },
+  {
+   "layout": "text",
+   "bg": "black",
+   "text": "BUT SOME THINGS ARE\nON A VENTILATOR",
+   "size": "large"
+  },
+  {
+   "layout": "free",
+   "bg": "white",
+   "els": [
+    {
+     "text": "LET'S GO",
+     "size": "giant",
+     "fit": "94",
+     "y": 50,
+     "z": 5
+    },
+    {
+     "src": "cut:s019_c",
+     "fx": "halftone+scissor",
+     "x": 78,
+     "y": 60,
+     "h": 78,
+     "rot": 5,
+     "jiggle": true
+    }
+   ]
+  },
+  {
+   "layout": "bigword",
+   "bg": "s129_a",
+   "word": "TODAY"
+  },
+  {
+   "layout": "agenda",
+   "bg": "black",
+   "current": 0,
+   "items": [
+    {
+     "text": "THE ROOM IS ON FIRE",
+     "image": "/home/claude/site/out/assets/this-is-fine.gif"
+    },
+    {
+     "text": "WHAT AI EATS FIRST",
+     "image": "s171_a"
+    },
+    {
+     "text": "\"THE MIDDLE\"",
+     "image": "s191_a"
+    },
+    {
+     "text": "WHAT SURVIVES",
+     "image": "s019_d"
+    },
+    {
+     "text": "HOW TO THINK ABOUT IT",
+     "image": "s195_a"
+    },
+    {
+     "text": "THE A24 BIT",
+     "image": "s129_a"
+    },
+    {
+     "text": "TAKEAWAYS (SORRY)",
+     "image": "s130_a"
+    }
+   ]
+  },
+  {
+   "layout": "bigword",
+   "bg": "s127_a",
+   "word": "THE ROOM\nIS ON FIRE",
+   "dim": 0.15
+  },
+  {
+   "layout": "sandwich",
+   "head": "SO YOU RUN AN AGENCY",
+   "images": [
+    {
+     "src": "/home/claude/site/out/assets/decks.jpg",
+     "fx": "torn"
+    }
+   ],
+   "punch": "AND THE WORK STILL LOOKS LIKE THIS"
+  },
+  {
+   "layout": "caption",
+   "bg": "s191_a",
+   "text": "EVERY BRIEF. SAME QUEUE. SAME DECK.",
+   "pos": "top",
+   "box": true
+  },
+  {
+   "layout": "free",
+   "els": [
+    {
+     "text": "THE CLIENT ALREADY TRIED IT",
+     "size": "large",
+     "y": 20,
+     "fit": "90"
+    },
+    {
+     "src": "cut:s483_a",
+     "fx": "scissor",
+     "x": 50,
+     "y": 64,
+     "h": 66,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "bg": "black",
+   "text": "IN A WEEKEND.\nFOR TWENTY BUCKS.",
+   "size": "large"
+  },
+  {
+   "layout": "overlap",
+   "head": "OUCH",
+   "image": "s312_c",
+   "ih": 72
+  },
+  {
+   "layout": "collage",
+   "head": "STUFF THAT USED TO TAKE A MONTH",
+   "bg": "white",
+   "seed": 4,
+   "images": [
+    {
+     "src": "/home/claude/site/out/assets/catalog.jpg",
+     "fx": "polaroid"
+    },
+    {
+     "src": "/home/claude/site/out/assets/sticky.jpg",
+     "fx": "torn+tape"
+    },
+    {
+     "src": "/home/claude/site/out/assets/decks.jpg",
+     "fx": "strip"
+    },
+    {
+     "src": "/home/claude/site/out/assets/hand.jpg",
+     "fx": "torn"
+    }
+   ],
+   "pill": "NOW TAKES AN AFTERNOON"
+  },
+  {
+   "layout": "text",
+   "text": "TURNS OUT\nHOURS WERE THE PRODUCT",
+   "size": "large"
+  },
+  {
+   "layout": "agenda",
+   "bg": "black",
+   "current": 1,
+   "items": [
+    {
+     "text": "THE ROOM IS ON FIRE",
+     "image": "/home/claude/site/out/assets/this-is-fine.gif"
+    },
+    {
+     "text": "WHAT AI EATS FIRST",
+     "image": "s171_a"
+    },
+    {
+     "text": "\"THE MIDDLE\"",
+     "image": "s191_a"
+    },
+    {
+     "text": "WHAT SURVIVES",
+     "image": "s019_d"
+    },
+    {
+     "text": "HOW TO THINK ABOUT IT",
+     "image": "s195_a"
+    },
+    {
+     "text": "THE A24 BIT",
+     "image": "s129_a"
+    },
+    {
+     "text": "TAKEAWAYS (SORRY)",
+     "image": "s130_a"
+    }
+   ]
+  },
+  {
+   "layout": "bigword",
+   "bg": "s171_a",
+   "word": "SLOP",
+   "sub": "(THE MIDDLE OF THE MENU)"
+  },
+  {
+   "layout": "wall",
+   "images": [
+    "s158_a",
+    "s191_a",
+    "s380_c",
+    "s158_a",
+    "s191_a",
+    "s380_c",
+    "s158_a",
+    "s191_a"
+   ],
+   "cols": 4,
+   "word": "MORE",
+   "dim": 0.35
+  },
+  {
+   "layout": "free",
+   "els": [
+    {
+     "text": "RESIZES. VARIANTS.\nTHE 47TH BANNER.",
+     "size": "large",
+     "y": 30
+    },
+    {
+     "src": "cut:s096_a",
+     "fx": "photocopy+scissor",
+     "x": 50,
+     "y": 72,
+     "h": 50,
+     "rot": 4
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "bg": "black",
+   "text": "THE STUFF YOU BILLED\nTHE MOST HOURS FOR",
+   "size": "large"
+  },
+  {
+   "layout": "text",
+   "text": "IS THE STUFF\nAI ~~EATS~~ ATE FIRST",
+   "size": "large"
+  },
+  {
+   "layout": "stat",
+   "bg": "black",
+   "stats": [
+    {
+     "n": "FINAL",
+     "label": "V1"
+    },
+    {
+     "n": "FINAL_\nFINAL",
+     "label": "V9"
+    },
+    {
+     "n": "???",
+     "label": "V47"
+    }
+   ],
+   "foot": "*you know the folder"
+  },
+  {
+   "layout": "caption",
+   "bg": "/home/claude/site/out/assets/treadmill.jpg",
+   "text": "MORE OUTPUT. SAME RETAINER.",
+   "pos": "bottom",
+   "box": true
+  },
+  {
+   "layout": "free",
+   "els": [
+    {
+     "text": "HEADCOUNT\nWAS THE MOAT",
+     "size": "huge",
+     "y": 45,
+     "x": 40,
+     "w": 70,
+     "align": "left",
+     "ax": "center"
+    },
+    {
+     "t": "scribble",
+     "kind": "x",
+     "x": 40,
+     "y": 45,
+     "w": 60,
+     "color": "#e11"
+    },
+    {
+     "src": "cut:s149_a",
+     "fx": "sticker",
+     "x": 84,
+     "y": 56,
+     "h": 80,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "bg": "black",
+   "text": "NOW IT'S THE ANCHOR",
+   "size": "large"
+  },
+  {
+   "layout": "agenda",
+   "bg": "black",
+   "current": 2,
+   "items": [
+    {
+     "text": "THE ROOM IS ON FIRE",
+     "image": "/home/claude/site/out/assets/this-is-fine.gif"
+    },
+    {
+     "text": "WHAT AI EATS FIRST",
+     "image": "s171_a"
+    },
+    {
+     "text": "\"THE MIDDLE\"",
+     "image": "s191_a"
+    },
+    {
+     "text": "WHAT SURVIVES",
+     "image": "s019_d"
+    },
+    {
+     "text": "HOW TO THINK ABOUT IT",
+     "image": "s195_a"
+    },
+    {
+     "text": "THE A24 BIT",
+     "image": "s129_a"
+    },
+    {
+     "text": "TAKEAWAYS (SORRY)",
+     "image": "s130_a"
+    }
+   ]
+  },
+  {
+   "layout": "bigword",
+   "bg": "s469_a",
+   "word": "THE MIDDLE",
+   "sub": "WHERE THE POOL USED TO BE"
+  },
+  {
+   "layout": "matrix",
+   "head": "WHERE DO YOU SIT?",
+   "axes": [
+    "WEIRD",
+    "CHEAP",
+    "SAFE",
+    "PRICEY"
+   ],
+   "cells": [
+    {
+     "image": "cut:s019_d"
+    },
+    {
+     "image": "cut:s096_a"
+    },
+    "most agencies (us, last year)",
+    {
+     "image": "cut:s302_a"
+    }
+   ]
+  },
+  {
+   "layout": "free",
+   "els": [
+    {
+     "text": "MOST AGENCIES",
+     "size": "head",
+     "x": 30,
+     "y": 62
+    },
+    {
+     "t": "scribble",
+     "kind": "circle",
+     "x": 30,
+     "y": 62,
+     "w": 30,
+     "h": 16,
+     "color": "#e11"
+    },
+    {
+     "text": "\"SAFE + PRICEY\"",
+     "size": "large",
+     "y": 30,
+     "fit": "80"
+    },
+    {
+     "text": "*the worst square to be in in 2027",
+     "size": "foot",
+     "font": "helv",
+     "italic": true,
+     "y": 92,
+     "caps": false
+    }
+   ]
+  },
+  {
+   "layout": "sandwich",
+   "head": "BIG SHOPS GET CHEAPER",
+   "images": [
+    "cut:s380_c"
+   ],
+   "punch": "TINY SHOPS GET LOUDER"
+  },
+  {
+   "layout": "overlap",
+   "head": "THE MIDDLE",
+   "punch": "GETS SQUEEZED",
+   "image": {
+    "src": "cut:s096_a",
+    "fx": "halftone+scissor"
+   },
+   "front": false,
+   "ih": 78
+  },
+  {
+   "layout": "caption",
+   "bg": "/home/claude/site/out/assets/laundromat.jpg",
+   "text": "WASH, RINSE, PITCH FOR FREE, REPEAT",
+   "pos": "top",
+   "box": true
+  },
+  {
+   "layout": "text",
+   "bg": "black",
+   "text": "SIDE NOTE:",
+   "size": "giant"
+  },
+  {
+   "layout": "text",
+   "text": "FREE PITCHES WERE ALWAYS\nA WEIRD IDEA",
+   "size": "large"
+  },
+  {
+   "layout": "free",
+   "bg": "/home/claude/site/out/assets/slot.jpg",
+   "els": [
+    {
+     "text": "NOW THEY'RE A SLOT MACHINE",
+     "size": "large",
+     "y": 88,
+     "box": true
+    }
+   ]
+  },
+  {
+   "layout": "agenda",
+   "bg": "black",
+   "current": 3,
+   "items": [
+    {
+     "text": "THE ROOM IS ON FIRE",
+     "image": "/home/claude/site/out/assets/this-is-fine.gif"
+    },
+    {
+     "text": "WHAT AI EATS FIRST",
+     "image": "s171_a"
+    },
+    {
+     "text": "\"THE MIDDLE\"",
+     "image": "s191_a"
+    },
+    {
+     "text": "WHAT SURVIVES",
+     "image": "s019_d"
+    },
+    {
+     "text": "HOW TO THINK ABOUT IT",
+     "image": "s195_a"
+    },
+    {
+     "text": "THE A24 BIT",
+     "image": "s129_a"
+    },
+    {
+     "text": "TAKEAWAYS (SORRY)",
+     "image": "s130_a"
+    }
+   ]
+  },
+  {
+   "layout": "bigword",
+   "bg": "s019_d",
+   "word": "WEIRD"
+  },
+  {
+   "layout": "text",
+   "bg": "black",
+   "size": "medium",
+   "boil": false,
+   "text": "WEIRD IS A POINT OF VIEW\nWEIRD IS TASTE YOU CAN'T PROMPT\nWEIRD MAKES THE CLIENT NERVOUS\nWEIRD GETS REMEMBERED\nWEIRD IS SLOW ON PURPOSE\nWEIRD OWNS THE OUTCOME\nWEIRD IS NOT A FILTER"
+  },
+  {
+   "layout": "map",
+   "bg": "black",
+   "center": "WEIRD",
+   "current": 0,
+   "nodes": [
+    {
+     "text": "TASTE",
+     "sub": "the eye \u00b7 the no",
+     "image": "s312_c"
+    },
+    {
+     "text": "HANDS",
+     "sub": "crafted \u00b7 imperfect",
+     "image": "/home/claude/site/out/assets/hand.jpg"
+    },
+    {
+     "text": "MEMORY",
+     "sub": "brand \u00b7 history",
+     "image": "s195_a"
+    },
+    {
+     "text": "LOOPS",
+     "sub": "ship \u00b7 learn \u00b7 ship",
+     "image": "s143_a"
+    },
+    {
+     "text": "OUTCOMES",
+     "sub": "not hours",
+     "image": "s161_a"
+    },
+    {
+     "text": "FRIENDS",
+     "sub": "the collective",
+     "image": "s326_a"
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "text": "TASTE IS SAYING NO\nTO 99 GOOD OPTIONS",
+   "size": "large"
+  },
+  {
+   "layout": "overlap",
+   "head": "THE",
+   "punch": "EYE",
+   "image": {
+    "src": "s040_a",
+    "fx": "torn"
+   },
+   "ih": 66
+  },
+  {
+   "layout": "free",
+   "els": [
+    {
+     "text": "THE HUMAN HAND\nGOT EXPENSIVE AGAIN",
+     "size": "large",
+     "y": 25
+    },
+    {
+     "src": "/home/claude/site/out/assets/hand.jpg",
+     "fx": "torn",
+     "x": 50,
+     "y": 68,
+     "h": 52,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "layout": "caption",
+   "bg": "/home/claude/site/out/assets/janitor.jpg",
+   "text": "SOMEONE STILL HAS TO CLEAN UP AFTER THE ROBOTS",
+   "pos": "bottom",
+   "box": true
+  },
+  {
+   "layout": "text",
+   "bg": "black",
+   "text": "MEMORY > MOOD BOARDS",
+   "size": "large"
+  },
+  {
+   "layout": "free",
+   "els": [
+    {
+     "src": "cut:s143_a",
+     "fx": "sticker",
+     "x": 50,
+     "y": 50,
+     "h": 80,
+     "rot": 8
+    },
+    {
+     "text": "SHIP. LEARN. SHIP.",
+     "size": "large",
+     "y": 50,
+     "z": 30
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "text": "OUTCOMES ~~HOURS~~",
+   "size": "giant",
+   "fit": "90"
+  },
+  {
+   "layout": "free",
+   "bg": "white",
+   "els": [
+    {
+     "src": "cut:s161_a",
+     "fx": "halftone+scissor",
+     "x": 30,
+     "y": 55,
+     "h": 88,
+     "rot": -3
+    },
+    {
+     "text": "NOBODY PAID JORDAN\nPER HOUR",
+     "size": "large",
+     "x": 68,
+     "y": 50,
+     "w": 55,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "layout": "agenda",
+   "bg": "black",
+   "current": 4,
+   "items": [
+    {
+     "text": "THE ROOM IS ON FIRE",
+     "image": "/home/claude/site/out/assets/this-is-fine.gif"
+    },
+    {
+     "text": "WHAT AI EATS FIRST",
+     "image": "s171_a"
+    },
+    {
+     "text": "\"THE MIDDLE\"",
+     "image": "s191_a"
+    },
+    {
+     "text": "WHAT SURVIVES",
+     "image": "s019_d"
+    },
+    {
+     "text": "HOW TO THINK ABOUT IT",
+     "image": "s195_a"
+    },
+    {
+     "text": "THE A24 BIT",
+     "image": "s129_a"
+    },
+    {
+     "text": "TAKEAWAYS (SORRY)",
+     "image": "s130_a"
+    }
+   ]
+  },
+  {
+   "layout": "bigword",
+   "bg": "s195_a",
+   "word": "HOW TO\nTHINK",
+   "dim": 0.2
+  },
+  {
+   "layout": "sliders",
+   "head": "PICK A SIDE",
+   "rows": [
+    [
+     "BILL HOURS",
+     "OWN OUTCOMES",
+     0.85
+    ],
+    [
+     "MAKE MORE",
+     "MAKE WEIRDER",
+     0.8
+    ],
+    [
+     "FIGHT THE TOOLS",
+     "EAT THE TOOLS",
+     0.9
+    ]
+   ]
+  },
+  {
+   "layout": "venn",
+   "a": "WHAT AI DOES FAST",
+   "b": "WHAT HUMANS DO WEIRD",
+   "both": "THE NEW AGENCY"
+  },
+  {
+   "layout": "free",
+   "els": [
+    {
+     "text": "MAKE 50",
+     "size": "giant",
+     "y": 40,
+     "fit": "80"
+    },
+    {
+     "text": "KEEP 1",
+     "size": "giant",
+     "y": 75,
+     "fit": "40",
+     "color": "#e11"
+    }
+   ]
+  },
+  {
+   "layout": "caption",
+   "bg": "/home/claude/site/out/assets/jetpack.jpg",
+   "text": "GIVE YOUR TEAM JETPACKS, NOT TIMESHEETS",
+   "pos": "bottom",
+   "box": true
+  },
+  {
+   "layout": "free",
+   "els": [
+    {
+     "text": "EVERY PROMPT HAS AN\nEXPIRY DATE",
+     "size": "large",
+     "y": 35
+    },
+    {
+     "src": "cut:s130_a",
+     "fx": "scissor",
+     "x": 50,
+     "y": 75,
+     "h": 45,
+     "rot": 5,
+     "jiggle": true
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "bg": "black",
+   "text": "FORGET FASTER\nTHAN YOUR TOOLS DO",
+   "size": "large"
+  },
+  {
+   "layout": "text",
+   "text": "ONE FINAL(ISH) THOUGHT",
+   "size": "large"
+  },
+  {
+   "layout": "overlap",
+   "head": "YOU DON'T",
+   "punch": "NEED TO BE BIGGER",
+   "image": "s326_a",
+   "ih": 60
+  },
+  {
+   "layout": "text",
+   "bg": "black",
+   "text": "YOU NEED FRIENDS",
+   "size": "giant",
+   "fit": "90"
+  },
+  {
+   "layout": "agenda",
+   "bg": "black",
+   "current": 5,
+   "items": [
+    {
+     "text": "THE ROOM IS ON FIRE",
+     "image": "/home/claude/site/out/assets/this-is-fine.gif"
+    },
+    {
+     "text": "WHAT AI EATS FIRST",
+     "image": "s171_a"
+    },
+    {
+     "text": "\"THE MIDDLE\"",
+     "image": "s191_a"
+    },
+    {
+     "text": "WHAT SURVIVES",
+     "image": "s019_d"
+    },
+    {
+     "text": "HOW TO THINK ABOUT IT",
+     "image": "s195_a"
+    },
+    {
+     "text": "THE A24 BIT",
+     "image": "s129_a"
+    },
+    {
+     "text": "TAKEAWAYS (SORRY)",
+     "image": "s130_a"
+    }
+   ]
+  },
+  {
+   "layout": "bigword",
+   "bg": "s444_a",
+   "word": "THE A24 BIT"
+  },
+  {
+   "layout": "text",
+   "text": "A24 MAKES A FEW\nSTRANGE BETS",
+   "size": "large"
+  },
+  {
+   "layout": "text",
+   "bg": "black",
+   "text": "AND PUTS ONE FLAG\nON ALL OF THEM",
+   "size": "large"
+  },
+  {
+   "layout": "tiles",
+   "head": "DIFFERENT STUDIOS. SAME TASTE.",
+   "images": [
+    "s445_a",
+    "s446_a",
+    "s202_a",
+    "s014_a"
+   ],
+   "punch": "(THAT'S THE WHOLE TRICK)"
+  },
+  {
+   "layout": "sandwich",
+   "head": "SHOPOS IS THAT, FOR",
+   "images": [
+    "s380_c"
+   ],
+   "punch": "CREATIVE STUDIOS"
+  },
+  {
+   "layout": "free",
+   "els": [
+    {
+     "text": "YOU KEEP YOUR NAME",
+     "size": "large",
+     "y": 22
+    },
+    {
+     "text": "YOU KEEP YOUR WEIRD",
+     "size": "large",
+     "y": 46
+    },
+    {
+     "text": "WE BRING THE LAB",
+     "size": "large",
+     "y": 70,
+     "color": "#e11"
+    }
+   ]
+  },
+  {
+   "layout": "caption",
+   "bg": "/home/claude/site/out/assets/i-work-here.jpg",
+   "text": "SAME SHIRT. VERY DIFFERENT PEOPLE.",
+   "pos": "top",
+   "box": true
+  },
+  {
+   "layout": "caption",
+   "bg": "/home/claude/site/out/assets/rocks.jpg",
+   "text": "THE LAB: AGENTS, MEMORY, PLUMBING",
+   "pos": "bottom",
+   "box": true
+  },
+  {
+   "layout": "free",
+   "bg": "/home/claude/site/out/assets/rock-hand.jpg",
+   "els": [
+    {
+     "text": "YOU JUST PLUG IN",
+     "size": "large",
+     "y": 88,
+     "box": true
+    }
+   ]
+  },
+  {
+   "layout": "agenda",
+   "bg": "black",
+   "current": 6,
+   "items": [
+    {
+     "text": "THE ROOM IS ON FIRE",
+     "image": "/home/claude/site/out/assets/this-is-fine.gif"
+    },
+    {
+     "text": "WHAT AI EATS FIRST",
+     "image": "s171_a"
+    },
+    {
+     "text": "\"THE MIDDLE\"",
+     "image": "s191_a"
+    },
+    {
+     "text": "WHAT SURVIVES",
+     "image": "s019_d"
+    },
+    {
+     "text": "HOW TO THINK ABOUT IT",
+     "image": "s195_a"
+    },
+    {
+     "text": "THE A24 BIT",
+     "image": "s129_a"
+    },
+    {
+     "text": "TAKEAWAYS (SORRY)",
+     "image": "s130_a"
+    }
+   ]
+  },
+  {
+   "layout": "bigword",
+   "bg": "/home/claude/site/out/assets/this-is-fine.gif",
+   "word": "RIDE THE FIRE",
+   "dim": 0.2
+  },
+  {
+   "layout": "overlap",
+   "head": "PRICE THE",
+   "punch": "OUTCOME",
+   "image": {
+    "src": "cut:s196_a",
+    "fx": "sticker"
+   },
+   "ih": 62
+  },
+  {
+   "layout": "bigword",
+   "bg": "s312_c",
+   "word": "HIRE TASTE",
+   "dim": 0.2
+  },
+  {
+   "layout": "free",
+   "els": [
+    {
+     "text": "MAKE IT WEIRD",
+     "size": "giant",
+     "y": 30,
+     "fit": "90"
+    },
+    {
+     "src": "cut:s019_f",
+     "fx": "scissor",
+     "x": 50,
+     "y": 70,
+     "h": 55,
+     "rot": -5,
+     "jiggle": true
+    }
+   ]
+  },
+  {
+   "layout": "bigword",
+   "bg": "s326_a",
+   "word": "FIND YOUR FRIENDS",
+   "dim": 0.2
+  },
+  {
+   "layout": "single",
+   "image": {
+    "src": "build/png/002.png",
+    "border": true
+   },
+   "tile_h": 70,
+   "pill": "SLIDE 2, FIVE MINUTES AGO"
+  },
+  {
+   "layout": "text",
+   "text": "THE ROOM IS STILL ON FIRE",
+   "size": "large"
+  },
+  {
+   "layout": "text",
+   "bg": "black",
+   "text": "BUT NOW YOU HAVE\nA JETPACK",
+   "size": "large"
+  },
+  {
+   "layout": "free",
+   "els": [
+    {
+     "text": "THAT WAS A LOT",
+     "size": "giant",
+     "y": 35,
+     "fit": "90"
+    },
+    {
+     "text": "COME BUILD WITH US. OR DON'T.\n(BUT DO.)",
+     "size": "medium",
+     "y": 72
+    }
+   ]
+  },
+  {
+   "layout": "free",
+   "bg": "black",
+   "els": [
+    {
+     "text": "The End",
+     "font": "vinque",
+     "size": 220,
+     "y": 45,
+     "color": "#fff",
+     "caps": false,
+     "boil": false
+    },
+    {
+     "text": "from friends at shopos",
+     "font": "mono",
+     "size": 40,
+     "y": 72,
+     "color": "#fff",
+     "caps": false
+    }
+   ]
+  }
+ ]
+}
