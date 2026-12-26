@@ -1,5 +1,7 @@
 # AGENCY SIGNALS 2027
 
+**Hosted version:** https://saitec.github.io/agency-signals/
+
 ```
         .--------------------------------------------.
         |                                            |
