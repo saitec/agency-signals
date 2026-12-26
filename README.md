@@ -502,3 +502,5 @@ GitHub Pages serves `main`, from the root. Push and it's up.
    |                                 |
    '---------------------------------'
 ```
+
+**Guides:** [How to change something](CONTRIBUTING.md) · [notes for agents](AGENTS.md) · [whose work we use](THIRD-PARTY.md)
